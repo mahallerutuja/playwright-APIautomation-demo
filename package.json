@@ -1,0 +1,28 @@
+{
+  "name": "playwright-apiautomation-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahallerutuja/playwright-APIautomation-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mahallerutuja/playwright-APIautomation-demo/issues"
+  },
+  "homepage": "https://github.com/mahallerutuja/playwright-APIautomation-demo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.3",
+    "cross-env": "^10.1.0"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "allure-playwright": "^3.10.0",
+    "dotenv": "^17.4.2"
+  }
+}
